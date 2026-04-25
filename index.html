@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SNAKE — Arcade Edition</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>SNAKE</h1>
+    <div class="tagline">ARCADE EDITION</div>
+  </header>
+
+  <div class="hud">
+    <div class="hud-box">
+      <div class="hud-label">SCORE</div>
+      <div class="hud-value" id="score">0</div>
+    </div>
+    <div class="hud-box">
+      <div class="hud-label">SPEED</div>
+      <div class="speed-bar" id="speedBar">
+        <div class="speed-pip active"></div>
+        <div class="speed-pip"></div>
+        <div class="speed-pip"></div>
+        <div class="speed-pip"></div>
+        <div class="speed-pip"></div>
+      </div>
+    </div>
+    <div class="hud-box">
+      <div class="hud-label">BEST</div>
+      <div class="hud-value" id="best">0</div>
+    </div>
+  </div>
+
+  <div class="canvas-wrapper">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Start Screen -->
+    <div class="overlay" id="startScreen">
+      <h2>READY?</h2>
+      <p>USE ARROW KEYS OR WASD<br/>TO CONTROL THE SNAKE</p>
+      <button class="btn" id="startBtn">START GAME</button>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div class="overlay hidden" id="gameOverScreen">
+      <h2 class="game-over-title">GAME OVER</h2>
+      <div class="score-display" id="finalScore"></div>
+      <p id="newBestMsg" class="new-best hidden">✦ NEW BEST SCORE ✦</p>
+      <button class="btn" id="restartBtn">PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <div class="controls-hint">
+    <span><span class="key">↑</span><span class="key">↓</span><span class="key">←</span><span class="key">→</span> MOVE</span>
+    <span><span class="key">P</span> PAUSE</span>
+    <span><span class="key">ESC</span> RESTART</span>
+  </div>
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>
